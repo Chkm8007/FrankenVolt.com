@@ -1,1 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FrankenVolt Hybrid Battery Repair Services - Mobile battery replacement, P0A80 diagnostics, ABS pump repair, and combination meter repair for all Toyota hybrids and all hybrid brands.">
+
+<title>Services | FrankenVolt Hybrid Battery Repair</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+}
+
+/* TOP CONTACT BAR */
+
+.top-contact-bar{
+    background:#7dff00;
+    color:black;
+    text-align:center;
+    font-weight:bold;
+    padding:10px;
+    font-size:16px;
+}
+
+.top-contact-bar a{
+    color:black;
+    text-decoration:none;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#000;
+    border-bottom:3px solid #7dff00;
+    padding:15px 10px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+nav a{
+    color:#7dff00;
+    text-decoration:none;
+    font-weight:bold;
+    text-transform:uppercase;
+    font-size:15px;
+}
+
+nav a:hover, nav a.active{
+    color:white;
+}
+
+/* PAGE HEADER */
+
+.page-header{
+    text-align:center;
+    padding:35px 20px 30px 20px;
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(125,255,0,.15),
+        transparent 60%
+    );
+}
+
+.page-header h1{
+    color:#7dff00;
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    color:#a8ff3f;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.sub-note{
+    color:#00d4ff;
+    font-size:16px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+/* BUTTONS */
+
+.buttons{
+    margin-top:25px;
+    text-align:center;
+}
+
+.button{
+    display:inline-block;
+    padding:15px 25px;
+    margin:8px;
+    background:#7dff00;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.button:hover{
+    background:white;
+}
+
+.button-blue{
+    background:#00d4ff;
+}
+
+.button-blue:hover{
+    background:#7defff;
+}
+
+.card-link{
+    display:inline-block;
+    margin-top:14px;
+    padding:9px 16px;
+    background:#7dff00;
+    color:black;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    font-size:14px;
+    transition:.3s;
+}
+
+.card-link:hover{
+    background:white;
+}
+
+.card-link-blue{
+    background:#00d4ff;
+}
+
+.card-link-blue:hover{
+    background:#7defff;
+}
+
+/* CONTENT */
+
+.section{
+    max-width:1100px;
+    margin:auto;
+    padding:45px 20px;
+}
+
+.section h2{
+    text-align:center;
+    color:#7dff00;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+.highlight{
+    text-align:center;
+    font-size:22px;
+    color:#a8ff3f;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:#1a1a1a;
+    padding:22px;
+    border-left:5px solid #7dff00;
+    border-radius:8px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.service h3{
+    color:#7dff00;
+    margin-bottom:10px;
+}
+
+.service-blue{
+    border-left:5px solid #00d4ff;
+}
+
+.service-blue h3{
+    color:#00d4ff;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#000;
+    text-align:center;
+    padding:40px 20px;
+    border-top:3px solid #7dff00;
+}
+
+.footer p{
+    margin:5px 0;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+    .top-contact-bar{
+        font-size:14px;
+        line-height:1.5;
+    }
+
+    nav ul{
+        gap:12px;
+    }
+
+    nav a{
+        font-size:13px;
+    }
+
+    .page-header h1{
+        font-size:26px;
+    }
+
+    .tagline{
+        font-size:18px;
+    }
+
+    .button{
+        display:block;
+        max-width:280px;
+        margin:10px auto;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="top-contact-bar">
+📞 <a href="tel:3364320276">(336) 432-0276</a>
+&nbsp; | &nbsp;
+✉️ <a href="mailto:frankenvolt@frankenvolt.com">
+frankenvolt@frankenvolt.com
+</a>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html" class="active">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<header class="page-header">
+<h1>Our Hybrid Services</h1>
+<p class="tagline">⚡ Bringing Hybrid Batteries Back To Life Since 2009 ⚡</p>
+<p class="sub-note">All Toyota Hybrid Models &amp; Years • Open To Questions On All Hybrids</p>
+</header>
+
+<section class="section">
+
+<div class="highlight">
+Mobile Hybrid Repair &amp; Diagnostics Without Dealership Prices
+</div>
+
+<div class="services-grid">
+
+<div class="service">
+<div>
+<h3>⚡ Hybrid Battery Replacement</h3>
+<p>Mobile on-site installation of load-tested, balanced hybrid battery packs with clean busbars and a 2-year warranty—covering all Toyota hybrid models and years (Prius, Camry, Corolla, RAV4, Highlander, Avalon, Sienna, and Venza).</p>
+</div>
+<div>
+<a href="hybrid-batteries.html" class="card-link">🔋 VIEW BATTERY DETAILS</a>
+</div>
+</div>
+
+<div class="service">
+<div>
+<h3>⚡ Hybrid Battery &amp; Code Diagnostics</h3>
+<p>Full live-data cell block voltage and internal resistance testing for P0A80, P3000, P0A7F, cooling fan performance, and 12V auxiliary systems across all Toyota hybrids.</p>
+</div>
+<div>
+<a href="diagnostics.html" class="card-link">🔍 VIEW DIAGNOSTICS</a>
+</div>
+</div>
+
+<div class="service">
+<div>
+<h3>⚡ ABS Pump &amp; Actuator Repair</h3>
+<p>Troubleshooting and replacement for failing hybrid ABS brake actuators, accumulator pumps, constant buzzing under the hood, and brake warning lights.</p>
+</div>
+<div>
+<a href="abs-repair.html" class="card-link">🛑 VIEW ABS REPAIR</a>
+</div>
+</div>
+
+<div class="service">
+<div>
+<h3>⚡ Combination Meter Repair</h3>
+<p>Dashboard blackout repair when your Prius speedometer and multi-information display intermittently fail to turn on—saving you from costly dealer cluster replacements.</p>
+</div>
+<div>
+<a href="contact.html" class="card-link">📞 ASK ABOUT CLUSTER REPAIR</a>
+</div>
+</div>
+
+<div class="service">
+<div>
+<h3>⚡ Gen 1 To Gen 2 Conversions</h3>
+<p>Specialized battery upgrades for 2001–2003 Generation 1 Prius models using stronger Gen 2 modules for improved reliability and longevity.</p>
+</div>
+<div>
+<a href="hybrid-batteries.html" class="card-link">⚡ LEARN MORE</a>
+</div>
+</div>
+
+<div class="service service-blue">
+<div>
+<h3>💬 All-Make Hybrid Support &amp; Q&amp;A</h3>
+<p>Drive a Lexus, Honda, Ford, Hyundai, Kia, Chevrolet, or Nissan hybrid? We welcome questions on <strong>all hybrid vehicles</strong>. Call or text us anytime to talk through warning lights or trouble codes.</p>
+</div>
+<div>
+<a href="contact.html" class="card-link card-link-blue">💬 ASK A HYBRID QUESTION</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Ready To Schedule Service Or Ask A Question?</h2>
+
+<p style="text-align:center;">
+Call, text, or email FrankenVolt today—all Toyota hybrid years and all hybrid brands welcome.
+</p>
+
+<div class="buttons">
+<a href="tel:3364320276" class="button">📞 CALL NOW</a>
+<a href="sms:3364320276" class="button button-blue">💬 TEXT NOW</a>
+<a href="contact.html" class="button">✉️ ONLINE FORM</a>
+</div>
+
+</section>
+
+<footer class="footer">
+<p>⚡ FrankenVolt Hybrid Battery Repair ⚡</p>
+<p>Serving Toyota Hybrid Owners Since 2009 — Open To All Hybrids</p>
+<p>(336) 432-0276</p>
+<p>frankenvolt@frankenvolt.com</p>
+</footer>
+
+</body>
+</html>
 
