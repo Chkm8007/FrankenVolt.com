@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://frankenvolt.com/</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
-  <url><loc>https://frankenvolt.com</loc></url>
+  <url><loc>https://frankenvolt.com/about.html</loc></url>
+  <url><loc>https://frankenvolt.com/services.html</loc></url>
+  <url><loc>https://frankenvolt.com/hybrid-batteries.html</loc></url>
+  <url><loc>https://frankenvolt.com/diagnostics.html</loc></url>
+  <url><loc>https://frankenvolt.com/abs-repair.html</loc></url>
+  <url><loc>https://frankenvolt.com/gallery.html</loc></url>
+  <url><loc>https://frankenvolt.com/reviews.html</loc></url>
+  <url><loc>https://frankenvolt.com/faq.html</loc></url>
+  <url><loc>https://frankenvolt.com/contact.html</loc></url>
 </urlset>
