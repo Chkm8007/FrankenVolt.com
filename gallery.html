@@ -1,1 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gallery of FrankenVolt Hybrid Battery Repair builds, cell module balancing, busbar restoration, and mobile installations for all Toyota hybrids.">
 
+<title>Gallery | FrankenVolt Hybrid Battery Repair</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+}
+
+/* TOP CONTACT BAR */
+
+.top-contact-bar{
+    background:#7dff00;
+    color:black;
+    text-align:center;
+    font-weight:bold;
+    padding:10px;
+    font-size:16px;
+}
+
+.top-contact-bar a{
+    color:black;
+    text-decoration:none;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#000;
+    border-bottom:3px solid #7dff00;
+    padding:15px 10px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+nav a{
+    color:#7dff00;
+    text-decoration:none;
+    font-weight:bold;
+    text-transform:uppercase;
+    font-size:15px;
+}
+
+nav a:hover, nav a.active{
+    color:white;
+}
+
+/* PAGE HEADER */
+
+.page-header{
+    text-align:center;
+    padding:35px 20px 30px 20px;
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(125,255,0,.15),
+        transparent 60%
+    );
+}
+
+.page-header h1{
+    color:#7dff00;
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    color:#a8ff3f;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.sub-note{
+    color:#00d4ff;
+    font-size:16px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+/* BUTTONS */
+
+.buttons{
+    margin-top:25px;
+    text-align:center;
+}
+
+.button{
+    display:inline-block;
+    padding:15px 25px;
+    margin:8px;
+    background:#7dff00;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.button:hover{
+    background:white;
+}
+
+.button-blue{
+    background:#00d4ff;
+}
+
+.button-blue:hover{
+    background:#7defff;
+}
+
+/* CONTENT */
+
+.section{
+    max-width:1100px;
+    margin:auto;
+    padding:45px 20px;
+}
+
+.section h2{
+    text-align:center;
+    color:#7dff00;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:22px;
+}
+
+.gallery-card{
+    background:#1a1a1a;
+    border:1px solid #2b2b2b;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.gallery-img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+    border-bottom:3px solid #7dff00;
+}
+
+.gallery-placeholder{
+    height:220px;
+    background:#121212;
+    border-bottom:3px solid #7dff00;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    color:#7dff00;
+    text-align:center;
+    padding:18px;
+    font-weight:bold;
+    font-size:17px;
+}
+
+.gallery-placeholder span{
+    color:#aaa;
+    font-size:13px;
+    font-weight:normal;
+    margin-top:8px;
+}
+
+.gallery-placeholder-blue{
+    border-bottom:3px solid #00d4ff;
+    color:#00d4ff;
+}
+
+.gallery-caption{
+    padding:18px;
+}
+
+.gallery-caption h3{
+    color:#7dff00;
+    margin-bottom:8px;
+    font-size:19px;
+}
+
+.gallery-caption-blue h3{
+    color:#00d4ff;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#000;
+    text-align:center;
+    padding:40px 20px;
+    border-top:3px solid #7dff00;
+}
+
+.footer p{
+    margin:5px 0;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+    .top-contact-bar{
+        font-size:14px;
+        line-height:1.5;
+    }
+
+    nav ul{
+        gap:12px;
+    }
+
+    nav a{
+        font-size:13px;
+    }
+
+    .page-header h1{
+        font-size:26px;
+    }
+
+    .tagline{
+        font-size:18px;
+    }
+
+    .button{
+        display:block;
+        max-width:280px;
+        margin:10px auto;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="top-contact-bar">
+📞 <a href="tel:3364320276">(336) 432-0276</a>
+&nbsp; | &nbsp;
+✉️ <a href="mailto:frankenvolt@frankenvolt.com">
+frankenvolt@frankenvolt.com
+</a>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html" class="active">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<header class="page-header">
+<h1>Work Gallery</h1>
+<p class="tagline">⚡ Hybrid Battery Rebuilds, Module Testing &amp; Mobile Installations ⚡</p>
+<p class="sub-note">All Toyota Hybrid Models &amp; Years • Open To Questions On All Hybrids</p>
+</header>
+
+<section class="section">
+
+<div class="services-grid">
+
+<div class="gallery-card">
+<div class="gallery-placeholder">
+⚡ TOYOTA PRIUS PACK REBUILD ⚡
+<span>Upload photo to repo &amp; swap with &lt;img src="prius-pack.jpg" class="gallery-img"&gt;</span>
+</div>
+<div class="gallery-caption">
+<h3>Prius High-Voltage Packs (All Years)</h3>
+<p>Complete disassembly, individual module load-testing, and voltage balancing across every generation of Prius.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-placeholder">
+⚡ CAMRY, RAV4 &amp; HIGHLANDER HYBRIDS ⚡
+<span>Upload photo to repo &amp; swap with &lt;img src="toyota-suvs.jpg" class="gallery-img"&gt;</span>
+</div>
+<div class="gallery-caption">
+<h3>30- &amp; 34-Module Toyota Packs</h3>
+<p>Rebuilding and servicing larger Toyota hybrid battery packs across Camry, RAV4, Highlander, Avalon, Sienna, and Venza models.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-placeholder">
+⚡ COPPER BUSBAR &amp; HARNESS RESTORATION ⚡
+<span>Upload photo to repo &amp; swap with &lt;img src="busbars.jpg" class="gallery-img"&gt;</span>
+</div>
+<div class="gallery-caption">
+<h3>Corrosion-Free Busbars &amp; Sense Wires</h3>
+<p>Cleaning and restoring copper busbars and voltage-sensing harnesses to eliminate high-resistance P0A80 faults.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-placeholder">
+⚡ MOBILE DRIVEWAY INSTALLATION ⚡
+<span>Upload photo to repo &amp; swap with &lt;img src="mobile-service.jpg" class="gallery-img"&gt;</span>
+</div>
+<div class="gallery-caption">
+<h3>On-Site Mobile Hybrid Service</h3>
+<p>Clean, efficient driveway and roadside battery replacements with live scan-tool verification before we hand back your keys.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-placeholder">
+⚡ COOLING BLOWER &amp; VENT CLEANING ⚡
+<span>Upload photo to repo &amp; swap with &lt;img src="cooling-fan.jpg" class="gallery-img"&gt;</span>
+</div>
+<div class="gallery-caption">
+<h3>Hybrid Cooling Fan Maintenance</h3>
+<p>Removing built-up dust and pet hair from blower fans so your hybrid battery stays cool and lasts longer.</p>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-placeholder gallery-placeholder-blue">
+💬 ALL-MAKE HYBRID DIAGNOSTICS 💬
+<span>Upload photo to repo &amp; swap with &lt;img src="diagnostics.jpg" class="gallery-img"&gt;</span>
+</div>
+<div class="gallery-caption gallery-caption-blue">
+<h3>Live Cell Block Data &amp; All-Hybrid Q&amp;A</h3>
+<p>Checking module pair voltages and trouble codes—and answering questions for drivers of any hybrid make or model.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Ready To Get Your Hybrid Back On The Road?</h2>
+
+<p style="text-align:center;">
+Call or text us anytime for Toyota hybrid battery service or questions about any hybrid vehicle.
+</p>
+
+<div class="buttons">
+<a href="tel:3364320276" class="button">📞 CALL NOW</a>
+<a href="sms:3364320276" class="button button-blue">💬 TEXT US</a>
+</div>
+
+</section>
+
+<footer class="footer">
+<p>⚡ FrankenVolt Hybrid Battery Repair ⚡</p>
+<p>Serving Toyota Hybrid Owners Since 2009 — Open To All Hybrids</p>
+<p>(336) 432-0276</p>
+<p>frankenvolt@frankenvolt.com</p>
+</footer>
+
+</body>
+</html>
