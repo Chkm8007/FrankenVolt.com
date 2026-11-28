@@ -1,1 +1,351 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hybrid Battery & System Diagnostics by FrankenVolt - P0A80 testing, cell block voltage analysis, and hybrid troubleshooting for all Toyota hybrids and all hybrid brands.">
+
+<title>Hybrid Diagnostics | FrankenVolt Hybrid Battery Repair</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+}
+
+/* TOP CONTACT BAR */
+
+.top-contact-bar{
+    background:#7dff00;
+    color:black;
+    text-align:center;
+    font-weight:bold;
+    padding:10px;
+    font-size:16px;
+}
+
+.top-contact-bar a{
+    color:black;
+    text-decoration:none;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#000;
+    border-bottom:3px solid #7dff00;
+    padding:15px 10px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+nav a{
+    color:#7dff00;
+    text-decoration:none;
+    font-weight:bold;
+    text-transform:uppercase;
+    font-size:15px;
+}
+
+nav a:hover, nav a.active{
+    color:white;
+}
+
+/* PAGE HEADER */
+
+.page-header{
+    text-align:center;
+    padding:35px 20px 30px 20px;
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(125,255,0,.15),
+        transparent 60%
+    );
+}
+
+.page-header h1{
+    color:#7dff00;
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    color:#a8ff3f;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.sub-note{
+    color:#00d4ff;
+    font-size:16px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+/* BUTTONS */
+
+.buttons{
+    margin-top:25px;
+    text-align:center;
+}
+
+.button{
+    display:inline-block;
+    padding:15px 25px;
+    margin:8px;
+    background:#7dff00;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.button:hover{
+    background:white;
+}
+
+.button-blue{
+    background:#00d4ff;
+}
+
+.button-blue:hover{
+    background:#7defff;
+}
+
+/* CONTENT */
+
+.section{
+    max-width:1100px;
+    margin:auto;
+    padding:45px 20px;
+}
+
+.section h2{
+    text-align:center;
+    color:#7dff00;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+.highlight{
+    text-align:center;
+    font-size:22px;
+    color:#a8ff3f;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.intro-text{
+    text-align:center;
+    max-width:850px;
+    margin:0 auto 20px auto;
+    font-size:17px;
+    color:#e6e6e6;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:#1a1a1a;
+    padding:22px;
+    border-left:5px solid #7dff00;
+    border-radius:8px;
+}
+
+.service h3{
+    color:#7dff00;
+    margin-bottom:10px;
+}
+
+.service-blue{
+    border-left:5px solid #00d4ff;
+}
+
+.service-blue h3{
+    color:#00d4ff;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#000;
+    text-align:center;
+    padding:40px 20px;
+    border-top:3px solid #7dff00;
+}
+
+.footer p{
+    margin:5px 0;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+    .top-contact-bar{
+        font-size:14px;
+        line-height:1.5;
+    }
+
+    nav ul{
+        gap:12px;
+    }
+
+    nav a{
+        font-size:13px;
+    }
+
+    .page-header h1{
+        font-size:26px;
+    }
+
+    .tagline{
+        font-size:18px;
+    }
+
+    .button{
+        display:block;
+        max-width:280px;
+        margin:10px auto;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="top-contact-bar">
+📞 <a href="tel:3364320276">(336) 432-0276</a>
+&nbsp; | &nbsp;
+✉️ <a href="mailto:frankenvolt@frankenvolt.com">
+frankenvolt@frankenvolt.com
+</a>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html" class="active">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<header class="page-header">
+<h1>Hybrid Battery &amp; System Diagnostics</h1>
+<p class="tagline">⚡ Pinpoint The Real Problem Before You Spend Money ⚡</p>
+<p class="sub-note">All Toyota Hybrid Models &amp; Years • Open To Questions On All Hybrids</p>
+</header>
+
+<section class="section">
+
+<h2>Why Accurate Hybrid Diagnostics Matter</h2>
+
+<div class="highlight">
+Not Every Warning Light Means You Need A New Hybrid Battery
+</div>
+
+<p class="intro-text">
+A "Check Hybrid System" warning or Red Triangle of Death can be triggered by a weak high-voltage cell block, a corroded voltage sense wire, a clogged cooling fan, a failing 12V auxiliary battery, or an inverter/cooling pump issue. Replacing parts without proper testing wastes money.
+</p>
+
+<p class="intro-text">
+FrankenVolt performs thorough mobile hybrid diagnostics across <strong>all Toyota hybrid models and years</strong>—and if you drive <strong>any other hybrid brand</strong>, call or text us with your trouble codes or symptoms for honest advice.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>What We Test &amp; Check</h2>
+
+<div class="services-grid">
+
+<div class="service">
+<h3>📊 Cell Block Voltage &amp; Resistance</h3>
+We read live data across every battery module pair under both charge and heavy discharge loads to spot weak or imbalanced blocks.
+</div>
+
+<div class="service">
+<h3>🔍 Hybrid Trouble Codes (DTCs)</h3>
+Full scanning and freeze-frame analysis for <strong>P0A80, P3000, P0A7F, P3011–P3024, P0A93</strong>, and sub-codes that basic code readers miss.
+</div>
+
+<div class="service">
+<h3>🌬️ Cooling Fan &amp; Temperature Sensors</h3>
+Checking intake temperatures, blower fan speed, and duct blockage that cause thermal throttling and premature battery wear.
+</div>
+
+<div class="service">
+<h3>🔋 12V Auxiliary &amp; Inverter Health</h3>
+Testing 12V resting and cranking/boot voltage, inverter coolant flow, and DC-to-DC converter charging output.
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Have Trouble Codes Or Dashboard Warnings?</h2>
+
+<div class="services-grid">
+
+<div class="service">
+<h3>🚗 All Toyota Hybrids (Every Year)</h3>
+Prius (all generations &amp; trims), Camry, Corolla, RAV4, Highlander, Avalon, Sienna, and Venza hybrids—on-site mobile testing available.
+</div>
+
+<div class="service service-blue">
+<h3>💬 Questions On Any Hybrid Brand</h3>
+Already had a parts store or shop pull codes on a Lexus, Honda, Ford, Hyundai, Kia, Chevy, or Nissan hybrid? Text us the codes and we'll help explain what they mean.
+</div>
+
+</div>
+
+<div class="buttons">
+<a href="tel:3364320276" class="button">📞 CALL FOR DIAGNOSTICS</a>
+<a href="sms:3364320276" class="button button-blue">💬 TEXT YOUR CODES</a>
+<a href="services.html" class="button">🔋 ALL SERVICES</a>
+</div>
+
+</section>
+
+<footer class="footer">
+<p>⚡ FrankenVolt Hybrid Battery Repair ⚡</p>
+<p>Serving Toyota Hybrid Owners Since 2009 — Open To All Hybrids</p>
+<p>(336) 432-0276</p>
+<p>frankenvolt@frankenvolt.com</p>
+</footer>
+
+</body>
+</html>
