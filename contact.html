@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Contact FrankenVolt Hybrid Battery Repair by phone, text, or email for all Toyota hybrid models and years, plus questions on all hybrids.">
+<meta name="description" content="Contact FrankenVolt Hybrid Battery Repair for mobile repairs across the East Coast. Cost varies by location - call, text, or email for a quote.">
 
 <title>Contact | FrankenVolt Hybrid Battery Repair</title>
 
@@ -154,7 +154,7 @@ nav a:hover, nav a.active{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
     gap:20px;
-    margin-bottom:40px;
+    margin-bottom:35px;
 }
 
 .service{
@@ -189,6 +189,33 @@ nav a:hover, nav a.active{
 
 .contact-link-blue{
     color:#00d4ff;
+}
+
+.area-banner{
+    background:#1a1a1a;
+    border:2px solid #7dff00;
+    border-radius:10px;
+    padding:22px;
+    text-align:center;
+    max-width:720px;
+    margin:0 auto 35px auto;
+}
+
+.area-banner h3{
+    color:#7dff00;
+    margin-bottom:8px;
+    font-size:20px;
+}
+
+.area-banner p{
+    color:#e6e6e6;
+    font-size:15px;
+}
+
+.area-banner .cost-note{
+    color:#00d4ff;
+    font-weight:bold;
+    margin-top:8px;
 }
 
 /* FORM */
@@ -310,7 +337,7 @@ frankenvolt@frankenvolt.com
 
 <header class="page-header">
 <h1>Contact FrankenVolt</h1>
-<p class="tagline">⚡ Call, Text, Or Email Anytime ⚡</p>
+<p class="tagline">⚡ Mobile Repairs Across The East Coast ⚡</p>
 <p class="sub-note">All Toyota Hybrid Models &amp; Years • Open To Questions On All Hybrids</p>
 </header>
 
@@ -321,13 +348,13 @@ frankenvolt@frankenvolt.com
 <div class="service">
 <h3>📞 Call Directly</h3>
 <a href="tel:3364320276" class="contact-link">(336) 432-0276</a>
-<p>Fastest way to get a battery quote, schedule mobile service, or ask a hybrid question.</p>
+<p>Call with your city/state and vehicle details for an exact East Coast mobile quote.</p>
 </div>
 
 <div class="service service-blue">
 <h3>💬 Text Us Anytime</h3>
 <a href="sms:3364320276" class="contact-link contact-link-blue">(336) 432-0276</a>
-<p>Text your vehicle's year, make, model, and any dashboard warning lights or trouble codes.</p>
+<p>Text your city/ZIP, year, make, model, and any dashboard warning lights or codes.</p>
 </div>
 
 <div class="service">
@@ -338,9 +365,15 @@ frankenvolt@frankenvolt.com
 
 </div>
 
+<div class="area-banner">
+<h3>🚐 East Coast Mobile Service Coverage</h3>
+<p>Based in North Carolina and traveling across NC, SC, VA, GA, TN, MD, DE, PA, NJ, NY, FL, and surrounding East Coast states.</p>
+<p class="cost-note">💲 Cost will vary depending on your location—include your city &amp; state below for an accurate quote!</p>
+</div>
+
 <div class="form-box">
-<h2>Send A Hybrid Question Or Service Request</h2>
-<p>Fill out your details below and tap to send straight to our phone or inbox—any Toyota hybrid year or any hybrid brand is welcome.</p>
+<h2>Get An East Coast Quote Or Ask A Hybrid Question</h2>
+<p>Fill out your vehicle and location details below and tap to send straight to our phone or inbox.</p>
 
 <div class="form-group">
 <label for="name">Your Name</label>
@@ -353,8 +386,8 @@ frankenvolt@frankenvolt.com
 </div>
 
 <div class="form-group">
-<label for="city">Your City / Area</label>
-<input type="text" id="city" placeholder="e.g., Greensboro, Reidsville, Winston-Salem, High Point, Burlington">
+<label for="city">Your City, State &amp; ZIP Code (For Mobile Pricing)</label>
+<input type="text" id="city" placeholder="e.g., Greensboro NC, Charlotte NC, Richmond VA, Atlanta GA">
 </div>
 
 <div class="form-group">
@@ -372,7 +405,7 @@ frankenvolt@frankenvolt.com
 
 <footer class="footer">
 <p>⚡ FrankenVolt Hybrid Battery Repair ⚡</p>
-<p>Serving Toyota Hybrid Owners Since 2009 — Open To All Hybrids</p>
+<p>Serving Toyota Hybrid Owners Since 2009 — Mobile Repairs Across The East Coast</p>
 <p>(336) 432-0276</p>
 <p>frankenvolt@frankenvolt.com</p>
 </footer>
@@ -387,7 +420,7 @@ function buildMessage(){
 }
 
 function sendViaEmail(){
-    const subject = encodeURIComponent('FrankenVolt Hybrid Inquiry');
+    const subject = encodeURIComponent('FrankenVolt East Coast Hybrid Inquiry');
     const body = encodeURIComponent(buildMessage());
     window.location.href = `mailto:frankenvolt@://frankenvolt.com{subject}&body=${body}`;
 }
@@ -400,4 +433,3 @@ function sendViaSMS(){
 
 </body>
 </html>
-
